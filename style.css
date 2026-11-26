@@ -1,0 +1,178 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff8ed;
+    color: #333;
+}
+
+header {
+    background: #1ca547;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 8px;
+}
+nav {
+    background: #247447;
+    padding: 13px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    text-align: center;
+    padding: 55px 15px;
+    background: #e3e1e0;
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: #1ca55a;
+}
+
+.hero p {
+    margin: 12px 0 25px;
+}
+
+.button-link {
+    display: inline-block;
+    background: #1ca57e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.button-link:hover {
+    background: #13783d;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 15px;
+}
+
+.section-title {
+    text-align: center;
+    color: #1ca55a;
+    margin-bottom: 25px;
+}
+
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #0002;
+    text-align: center;
+    padding-bottom: 18px;
+}
+
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.food-card h3 {
+    margin: 13px;
+    color: #044113;
+}
+
+.food-card p {
+    color: #666;
+    padding: 0 12px;
+    min-height: 40px;
+    line-height: 1.5;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #247447;
+    margin: 14px;
+}
+
+.order-info {
+    background: rgb(225, 255, 227);
+    margin-top: 40px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0002;
+    text-align: center;
+}
+
+.order-info h2 {
+    color: #7ea486;
+    margin-bottom: 15px;
+}
+
+.order-info p {
+    line-height: 1.6;
+}
+
+.order-info .note {
+    color: #666;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+footer {
+    background: #1ca547;
+    color: rgba(255, 255, 255, 0.913);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+}
